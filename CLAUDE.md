@@ -23,4 +23,4 @@ Findings werden mit Schweregrad (CRITICAL / HIGH / MEDIUM / LOW) und Datei/Zeile
 
 ## Hinweis
 Dies ist ein Übungsrepo ohne produktive Konventionen. Bei echten Projektregeln
-diese Datei erweitern (Architektur, verbotene Endpunkte, Teststrategie usw.).
+diese Datei erweitern (Architektur, verbotene Endpunk
